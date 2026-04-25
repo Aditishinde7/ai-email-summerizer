@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Email Summarizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Smart AI Email Summarizer</h1>
+
+<textarea id="emailInput" placeholder="Paste email here..."></textarea>
+
+<select id="length">
+    <option value="short">Short</option>
+    <option value="medium">Medium</option>
+    <option value="long">Long</option>
+</select>
+
+<input type="file" id="fileInput">
+
+<button onclick="summarize()">Summarize</button>
+<button onclick="toggleTheme()">Toggle Theme</button>
+<div id="loader" class="hidden">Loading...</div>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
